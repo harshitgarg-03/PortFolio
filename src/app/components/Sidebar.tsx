@@ -43,16 +43,14 @@ export function Sidebar({ tokens }: SidebarProps) {
       {/* Avatar */}
       <div className="flex justify-center mb-[24px]">
         <div
-          aria-label="Harshit Garg"
-          className="h-[170px] w-[170px] rounded-[12px] flex items-center justify-center"
-          style={{
-            background:
-              'linear-gradient(135deg, rgba(112,223,241,0.22), rgba(255,255,255,0.04)), #252628',
-            border: `1px solid ${border}`,
-            color: textPrimary,
-          }}
+          className="h-[170px] w-[170px] overflow-hidden rounded-[12px]"
+          style={{ border: `1px solid ${border}` }}
         >
-          <img src={userIMg} className='h-full w-full object-cover rounded-[12px]'/>
+          <img
+            src={userIMg}
+            alt="Portrait of Harshit Garg"
+            className="block h-full w-full object-cover object-[50%_20%]"
+          />
         </div>
       </div>
 

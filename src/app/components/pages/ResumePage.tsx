@@ -22,7 +22,8 @@ const skillRows = [
   { name: "Databases", items: "MongoDB, PostgreSQL, Prisma ORM" },
   { name: "State & Validation", items: "Zustand, TanStack Query, Zod" },
   { name: "Languages", items: "TypeScript, JavaScript, Java, Python" },
-  { name: "Tools & DevOps", items: "Git, GitHub, Docker, Vercel, Cloudinary" },
+  { name: "DevOps & Cloud", items: "Docker, Kubernetes, Jenkins, Linux, Terraform, AWS, CI/CD" },
+  { name: "Tools & Hosting", items: "Git, GitHub, Vercel, Cloudinary" },
   { name: "Core CS", items: "Data Structures & Algorithms" },
   {
   name: "Generative AI",
@@ -95,7 +96,7 @@ export function ResumePage({ tokens }: PageProps) {
           }}
         >
           <a
-            href="https://drive.google.com/file/d/17xSFqOJ5rgV_K7oM4Chxj7rJvEwN97nL/view?usp=drive_link"
+            href="https://drive.google.com/file/d/19i_QrTsGwnRGRT2HiAdbgi1numktsW85/view?usp=sharing"
             target="_blank"
           >
           Download CV

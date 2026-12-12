@@ -21,6 +21,15 @@ const experiences = [
     current: false,
   },
   {
+    role: 'Full Stack & AI Developer',
+    company: 'DocMind AI — PDF Analyzer',
+    period: '2026',
+    location: 'Remote',
+    desc: 'Built a RAG-based app to chat with PDFs: FastAPI backend with a LangGraph pipeline, local fastembed embeddings in ChromaDB, streamed Gemini answers with page-level citations that highlight the source in the PDF viewer, multi-document compare mode, Redis caching, per-user rate limiting, and JWT auth with Better Auth. Runs locally with Docker Compose for PostgreSQL and Redis.',
+    highlights: ['Python', 'FastAPI', 'LangGraph', 'ChromaDB', 'Redis', 'Next.js', 'Docker'],
+    current: false,
+  },
+  {
     role: 'Backend Developer',
     company: 'AI Quiz App — Adaptive Assessment Platform',
     period: '2025',

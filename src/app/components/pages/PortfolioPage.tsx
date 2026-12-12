@@ -1,7 +1,7 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, FileSearch, Github } from 'lucide-react';
 import { motion } from 'motion/react';
 import type { PageProps } from '../../types';
-import { projects } from '../../data/projects';
+import { docMind, projects } from '../../data/projects';
 import { ProjectPreview } from '../ProjectPreview';
 
 export function PortfolioPage({ tokens }: PageProps) {
@@ -19,12 +19,67 @@ export function PortfolioPage({ tokens }: PageProps) {
             marginBottom: '5px',
           }}
         >
-          Project
+          Projects
         </h2>
         <p style={{ fontSize: '13.5px', color: textMuted }}>
-          Selected full-stack projects from my resume.
+          Selected full-stack and AI projects.
         </p>
       </div>
+
+      <section
+        aria-labelledby="docmind-title"
+        className="mb-8 rounded-2xl p-5 sm:p-7"
+        style={{ backgroundColor: card2, border: `1px solid ${border}` }}
+      >
+        <div className="mb-4 flex items-center gap-3">
+          <span
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+            style={{ backgroundColor: accentBg, color: accent }}
+          >
+            <FileSearch size={20} aria-hidden="true" />
+          </span>
+          <div>
+            <h3 id="docmind-title" className="text-lg font-semibold" style={{ color: textPrimary }}>
+              {docMind.title}
+            </h3>
+            <p className="text-xs" style={{ color: textMuted }}>
+              PDF research assistant · 2026
+            </p>
+          </div>
+        </div>
+
+        <p className="text-sm leading-relaxed" style={{ color: textSecondary }}>
+          Ask questions about PDFs and jump to the source page from a citation.
+          Compare multiple documents in the same conversation.
+        </p>
+        <ul className="my-4 list-disc space-y-2 pl-5 text-sm leading-relaxed" style={{ color: textSecondary }}>
+          <li>Built a FastAPI retrieval-augmented generation (RAG) pipeline with LangGraph and local embeddings stored in ChromaDB.</li>
+          <li>Streamed Gemini answers with clickable citations that highlight the source in the PDF viewer.</li>
+          <li>Added Redis caching and per-user rate limiting, with Docker Compose for local PostgreSQL and Redis.</li>
+        </ul>
+        <ul aria-label="DocMind AI tech stack" className="flex flex-wrap gap-1.5">
+          {docMind.stack.map((technology) => (
+            <li
+              key={technology}
+              className="rounded-lg px-2.5 py-1 text-xs font-medium"
+              style={{ backgroundColor: border, color: textSecondary }}
+            >
+              {technology}
+            </li>
+          ))}
+        </ul>
+        <a
+          href={docMind.repository}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold hover:underline"
+          style={{ color: accent, backgroundColor: accentBg }}
+        >
+          <Github size={16} aria-hidden="true" />
+          View source on GitHub
+          <ArrowUpRight size={14} aria-hidden="true" />
+        </a>
+      </section>
 
       <div className="flex flex-col gap-5">
         {projects.map((p, i) => (

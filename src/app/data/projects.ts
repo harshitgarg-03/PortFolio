@@ -75,3 +75,13 @@ export const projects: Project[] = [
     previewTone: "#F4F4F4",
   },
 ];
+
+export const docMind = {
+  title: 'DocMind AI',
+  repository: 'https://github.com/harshitgarg-03/DOC-MIND-AI',
+  stack: [
+    'Next.js', 'FastAPI', 'LangGraph', 'Gemini', 'ChromaDB', 'PostgreSQL', 'Redis', 'Docker Compose',
+  ],
+};
+
+export const projectCount = [docMind, ...projects].length;

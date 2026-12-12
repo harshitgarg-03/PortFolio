@@ -20,6 +20,14 @@ const projects = [
     year: '2026',
   },
   {
+    name: 'docmind-ai',
+    desc: 'Chat with your PDFs using RAG: LangGraph pipeline, local embeddings in ChromaDB, streamed Gemini answers with clickable page citations, multi-PDF compare mode, Redis caching, and rate limiting.',
+    tags: ['Python', 'FastAPI', 'LangGraph', 'ChromaDB', 'Next.js'],
+    stars: 0,
+    lang: 'Python',
+    year: '2026',
+  },
+  {
     name: 'shortit-url-shortener',
     desc: 'URL shortener with JWT authentication, HTTP-only cookies, Vercel deployment, personalized dashboard, link tracking, and analytics.',
     tags: ['Node.js', 'Express.js', 'MongoDB'],

@@ -1,7 +1,8 @@
 import { Star, Folder, ExternalLink } from 'lucide-react';
 import { motion } from 'motion/react';
 import type { PageProps } from '../../types';
-import { projects } from '../../data/projects';
+import { projects, projectCount } from '../../data/projects';
+import { skillGroups } from '../../data/skills';
 import { ProjectPreview } from '../ProjectPreview';
 
 function SectionHeader({
@@ -41,29 +42,29 @@ function SectionHeader({
 export function AboutPage({ tokens }: PageProps) {
   const { textPrimary, textSecondary, textMuted, card2, border, accent } = tokens;
 
+  const skillCount = new Set(skillGroups.flatMap(({ skills }) => skills)).size;
   const stats = [
-    { value: '10+', label: 'PROJECTS BUILT' },
-    { value: '12+', label: 'CORE TECH STACKS' },
-    { value: '2', label: 'HACKATHON LED' },
+    { value: projectCount+"+", label: 'Projects showcased' },
+    { value: "20+", label: 'Skills & tools' },
+    { value: '2+', label: 'Hackathons led' },
   ];
 
   const portfolios = projects.slice(0, 2);
 
   return (
     <div className="space-y-[48px]">
-      {/* Digital Identity */}
       <section>
-        <SectionHeader title="Digital Identity" tokens={tokens} />
+        <SectionHeader title="About Me" tokens={tokens} />
         <div className="mt-[23px] space-y-[17px] max-w-[830px]">
           <p style={{ color: textSecondary, fontSize: '15.8px', lineHeight: '1.5' }}>
-            I'm Harshit Garg, a Full Stack Developer and MERN Stack Developer based in Noida,
-            Uttar Pradesh, India. I build responsive web applications, REST APIs, and scalable
-            product experiences using React, Next.js, Node.js, Express, MongoDB, and PostgreSQL.
+            I'm Harshit Garg, a full-stack developer and AI/ML engineering student based in Noida.
+            I build web apps from the interface to the API and database. For DocMind AI, I built a PDF
+            research assistant that lets you compare documents and jump from an answer to the exact source page.
           </p>
           <p style={{ color: textSecondary, fontSize: '15.8px', lineHeight: '1.5' }}>
-            I'm pursuing a B.Tech in Computer Science and Engineering with AI/ML at Accurate
-            Institute of Management & Technology. My work includes learning management systems,
-            finance dashboards, URL shorteners, AI quiz platforms, and API-driven web apps.
+            My projects include a learning platform with separate workflows for students, instructors, and
+            admins, and a finance dashboard you can ask about your spending. I'm also building my DevOps
+            skills with Docker, Kubernetes, Jenkins, Linux, Terraform, and AWS.
           </p>
         </div>
       </section>
@@ -75,7 +76,7 @@ export function AboutPage({ tokens }: PageProps) {
           icon={<Star className="w-[22px] h-[22px]" style={{ color: textPrimary }} />}
           tokens={tokens}
         />
-        <div className="mt-[32px] grid grid-cols-3 gap-[62px] max-w-[760px]">
+        <div className="mt-[32px] grid grid-cols-3 gap-4 sm:gap-8 max-w-[760px]">
           {stats.map((s, i) => (
             <motion.div
               key={i}

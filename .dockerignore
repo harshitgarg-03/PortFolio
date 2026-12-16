@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!index.html
+!vite.config.ts
+!postcss.config.mjs
+!src/
+!src/**
+!deploy/
+!deploy/nginx.conf

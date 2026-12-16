@@ -8,4 +8,7 @@
   Run `npm i` to install the dependencies.
 
   Run `npm run dev` to start the development server.
-  
+
+  ## Deployment
+
+  Follow the [Docker, Jenkins, Terraform, and K3s on AWS walkthrough](deploy/README.md).

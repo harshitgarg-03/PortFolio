@@ -80,7 +80,7 @@ export function Sidebar({ tokens }: SidebarProps) {
             fontWeight: 400,
           }}
         >
-          Full Stack Developer
+          Full Stack AI Developer
         </p>
       </div>
 
